@@ -120,49 +120,48 @@ The following figures are stored in the `Project_Documents/` directory of the pr
 
 #### Figure 1. Ozone Distribution Map
 
-![Ozone Distribution Map](https://github.com/cheng-zhaoyi/Semester-Project-data-science-project/main/Project_Documents/01_Folium_Map_O3.jpg)
+![Ozone Distribution Map](https://github.com/cheng-zhaoyi/Semester-Project-data-science-project/blob/main/Project_Documents/01_Folium_Map_O3.html)
 
 #### Figure 2. Monthly Temperature and Ozone Trends
 
-![Monthly Temperature and Ozone](https://github.com/cheng-zhaoyi/Semester-Project-data-science-project/main/Project_Documents/02_Line_Temp_O3.png)
+![Monthly Temperature and Ozone](https://github.com/cheng-zhaoyi/Semester-Project-data-science-project/blob/main/Project_Documents/02_Line_Temp_O3.png)
 
 #### Figure 3. Correlation Heatmap
 
-![Correlation Heatmap](https://github.com/cheng-zhaoyi/Semester-Project-data-science-project/main/Project_Documents/03_Correlation_Heatmap.png)
+![Correlation Heatmap](https://github.com/cheng-zhaoyi/Semester-Project-data-science-project/blob/main/Project_Documents/03_Correlation_Heatmap.png)
 
 #### Figure 4. Heatwave versus Normal Days
 
-![Heatwave Violin Plot](https://github.com/cheng-zhaoyi/Semester-Project-data-science-project/main/Project_Documents/04_Violin_Heatwave_O3.jpg)
+![Heatwave Violin Plot](https://github.com/cheng-zhaoyi/Semester-Project-data-science-project/blob/main/Project_Documents/04_Violin_Heatwave_O3.jpg)
 
 #### Figure 5. Seasonal Ozone Boxplot
 
-![Seasonal Ozone Boxplot](https://github.com/cheng-zhaoyi/Semester-Project-data-science-project/main/Project_Documents/05_Boxplot_Season_O3.png)
+![Seasonal Ozone Boxplot](https://github.com/cheng-zhaoyi/Semester-Project-data-science-project/blob/main/Project_Documents/05_Boxplot_Season_O3.png)
 
 #### Figure 6. Seasonal Temperature–Ozone Relationship
 
-![Seasonal Ozone Scatter](https://github.com/cheng-zhaoyi/Semester-Project-data-science-project/main/Project_Documents/06_Season_O3_Scatter.png)
+![Seasonal Ozone Scatter](https://github.com/cheng-zhaoyi/Semester-Project-data-science-project/blob/main/Project_Documents/06_Season_O3_Scatter.png)
 
 #### Figure 7. Seasonal Lag Correlation
 
-![Seasonal Lag Correlation](https://github.com/cheng-zhaoyi/Semester-Project-data-science-project/main/Project_Documents/07_Seasonal_Lag_Correlation.png)
+![Seasonal Lag Correlation](https://github.com/cheng-zhaoyi/Semester-Project-data-science-project/blob/main/Project_Documents/07_Seasonal_Lag_Correlation.png)
 
 #### Figure 8. Seasonal Ozone Exceedance
 
-![Seasonal Ozone Exceedance](https://github.com/cheng-zhaoyi/Semester-Project-data-science-project/main/Project_Documents/08_Pie_Exceedance_Season.png)
+![Seasonal Ozone Exceedance](https://github.com/cheng-zhaoyi/Semester-Project-data-science-project/blob/main/Project_Documents/08_Pie_Exceedance_Season.png)
 
 #### Figure 9. GAM Nonlinear Relationship
 
-![GAM Nonlinear Fit](https://github.com/cheng-zhaoyi/Semester-Project-data-science-project/main/Project_Documents/09_GAM_Nonlinear_Fit.jpg)
+![GAM Nonlinear Fit](https://github.com/cheng-zhaoyi/Semester-Project-data-science-project/blob/main/Project_Documents/09_GAM_Nonlinear_Fit.jpg)
 
 #### Figure 10. Monthly Temperature, Ozone and NO₂
 
-![Monthly Temperature Ozone NO2](https://github.com/cheng-zhaoyi/Semester-Project-data-science-project/main/Project_Documents/10_Monthly_Temp_O3_NO2.png)
+![Monthly Temperature Ozone NO2](https://github.com/cheng-zhaoyi/Semester-Project-data-science-project/blob/main/Project_Documents/10_Monthly_Temp_O3_NO2.png)
 
 #### Figure 11. Smoothed Ozone and PM2.5 Trends
 
-![Smoothed Ozone and PM2.5](https://github.com/cheng-zhaoyi/Semester-Project-data-science-project/main/Project_Documents/11_Area_Smoothed_O3.png)
+![Smoothed Ozone and PM2.5](https://github.com/cheng-zhaoyi/Semester-Project-data-science-project/blob/main/Project_Documents/11_Area_Smoothed_O3.png)
 
-[View the interactive Folium map](https://github.com/cheng-zhaoyi/Semester-Project-data-science-project/blob/main/Project_Documents/01_Folium_Map_O3.html)
 
 ### 6. Key Findings
 
